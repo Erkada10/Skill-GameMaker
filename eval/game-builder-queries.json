@@ -1,0 +1,82 @@
+[
+ {
+  "query": "сделай змейку",
+  "expect": true
+ },
+ {
+  "query": "арканоид с бонусами",
+  "expect": true
+ },
+ {
+  "query": "сапёр",
+  "expect": true
+ },
+ {
+  "query": "тетрис",
+  "expect": true
+ },
+ {
+  "query": "платформер с прыжками и монетками",
+  "expect": true
+ },
+ {
+  "query": "бесконечный раннер",
+  "expect": true
+ },
+ {
+  "query": "морской бой для двоих",
+  "expect": true
+ },
+ {
+  "query": "пинбол",
+  "expect": true
+ },
+ {
+  "query": "сделай игру про гонки, вид сверху",
+  "expect": true
+ },
+ {
+  "query": "3D-гонки в браузере",
+  "expect": true
+ },
+ {
+  "query": "воксельный мир как в майнкрафте",
+  "expect": true
+ },
+ {
+  "query": "3D-модель человека для печати",
+  "expect": false
+ },
+ {
+  "query": "отремонтируй мою игру, она не запускается",
+  "expect": false
+ },
+ {
+  "query": "напиши движок для Unity",
+  "expect": false
+ },
+ {
+  "query": "сделай сайт-портфолио",
+  "expect": false
+ },
+ {
+  "query": "приложение-калькулятор",
+  "expect": false
+ },
+ {
+  "query": "какая сегодня погода",
+  "expect": false
+ },
+ {
+  "query": "переведи этот текст",
+  "expect": false
+ },
+ {
+  "query": "напиши эссе о космосе",
+  "expect": false
+ },
+ {
+  "query": "почини баг в чужом коде",
+  "expect": false
+ }
+]
